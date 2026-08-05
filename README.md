@@ -12,6 +12,8 @@ Install a specific skill:
 
     /plugin install cloudflare-public-access@claude-skills
 
+    /plugin install zotero-obsidian-ingest@claude-skills
+
 After install, just ask Claude in plain language (e.g. "expose port 8080 to the public internet via cloudflare, auto-stop in 2 hours") and it'll use the skill.
 
 ## Included
@@ -19,6 +21,7 @@ After install, just ask Claude in plain language (e.g. "expose port 8080 to the 
 | Plugin | What it does |
 |---|---|
 | `cloudflare-public-access` | Expose any local TCP port (HTTP/WebSocket) to the public internet via a Cloudflare Tunnel — no firewall/security-group changes. With security policies (shared-secret URL, Cloudflare Access login, IP allowlist, auth proxy, SSH fallback) and time-limited auto-stop. |
+| `zotero-obsidian-ingest` | Plan and verify paper ingestion into a personal Zotero library and topic-structured Obsidian notes. Uses an explicit plan/apply boundary, deterministic deduplication, resumable manifests, and local-first PDF attachments. |
 
 ## Layout — adding a new skill
 
@@ -28,7 +31,7 @@ Each skill is its own plugin under `plugins/<plugin-name>/`:
     ├── .claude-plugin/plugin.json      # required: { "name": "..." }
     └── skills/<skill-name>/SKILL.md    # + any sibling asset files
 
-Add a matching entry to `.claude-plugin/marketplace.json` → `plugins[]` for each new plugin. Commit + push; users get updates automatically (versions track the git commit SHA).
+Add a matching entry to `.claude-plugin/marketplace.json` → `plugins[]` for each new plugin. Keep the SemVer in `plugin.json` and `marketplace.json` identical, then commit and push.
 
 ## License
 

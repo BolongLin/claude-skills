@@ -8,10 +8,19 @@
   "plugins": [
     {
       "name": "cloudflare-public-access",
+      "version": "1.0.0",
       "source": "./plugins/cloudflare-public-access",
       "description": "Expose any local TCP port (HTTP/WebSocket) to the public internet via a Cloudflare Tunnel (cloudflared), without opening firewall/security-group ports. Includes security policies (shared-secret URL, Cloudflare Access login, IP allowlist, auth proxy, SSH fallback) and time-limited auto-stop timers.",
       "category": "devops",
       "keywords": ["cloudflare", "tunnel", "networking", "public", "expose", "ngrok-alternative"]
+    },
+    {
+      "name": "zotero-obsidian-ingest",
+      "version": "1.0.0",
+      "source": "./plugins/zotero-obsidian-ingest",
+      "description": "Plan, deduplicate, archive, and verify papers across a personal Zotero library and Obsidian vault. Defaults to non-mutating plans and requires explicit approval before writes.",
+      "category": "research",
+      "keywords": ["zotero", "obsidian", "research", "papers", "arxiv", "literature-notes"]
     }
   ]
 }

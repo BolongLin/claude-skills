@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source_repository": "BolongLin/zotero-obsidian-toolchain",
+  "source_visibility": "private",
+  "source_commit": "4ca4069bc777682cfa0283084b451782b7fdaed3",
+  "source_path": "skills/zotero-obsidian-ingest",
+  "published_repository": "BolongLin/claude-skills",
+  "published_path": "plugins/zotero-obsidian-ingest",
+  "plugin_version": "1.0.0",
+  "cli_repository": "BolongLin/zotero-cli-cc",
+  "cli_commit": "92957b291024d364f2017343dc0f46df0fd740df",
+  "synced_at": "2026-08-05",
+  "public_adaptations": [
+    "Replace private-toolchain-only bootstrap instructions with public marketplace and skill installation paths"
+  ]
+}

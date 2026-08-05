@@ -1,0 +1,14 @@
+{
+  "name": "zotero-obsidian-ingest",
+  "version": "1.0.0",
+  "displayName": "Zotero to Obsidian Research Ingest",
+  "description": "Plan, deduplicate, archive, and verify research papers across a personal Zotero library and Obsidian vault with an explicit plan/apply boundary.",
+  "author": {
+    "name": "BolongLin",
+    "url": "https://github.com/BolongLin"
+  },
+  "homepage": "https://github.com/BolongLin/claude-skills",
+  "repository": "https://github.com/BolongLin/claude-skills",
+  "license": "MIT",
+  "keywords": ["zotero", "obsidian", "research", "papers", "arxiv", "literature-notes"]
+}

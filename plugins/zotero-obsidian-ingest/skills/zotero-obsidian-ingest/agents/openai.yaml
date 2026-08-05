@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero → Obsidian Research Ingest"
+  short_description: "安全规划并验证 Zotero 与 Obsidian 研究归档"
+  default_prompt: "Use $zotero-obsidian-ingest to plan this paper for Zotero and Obsidian, show me the manifest, and wait for explicit approval before applying it."

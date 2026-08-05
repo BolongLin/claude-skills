@@ -1,5 +1,6 @@
 {
   "name": "cloudflare-public-access",
+  "version": "1.0.0",
   "displayName": "Cloudflare Public Access",
   "description": "Expose any local TCP port to the public internet via a Cloudflare Tunnel — without opening firewall ports. Includes security policies and time-limited auto-stop.",
   "author": {
