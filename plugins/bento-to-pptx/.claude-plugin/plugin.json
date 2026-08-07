@@ -1,0 +1,14 @@
+{
+  "name": "bento-to-pptx",
+  "version": "1.0.0",
+  "displayName": "Bento to PPTX",
+  "description": "Convert a bento/slides deck (*.bento.html) into a fully editable native PowerPoint (.pptx) — real text boxes, shapes, connectors, tables, native charts and speaker notes, plus PowerPoint Morph pairing for bento morph slides.",
+  "author": {
+    "name": "BolongLin",
+    "url": "https://github.com/BolongLin"
+  },
+  "homepage": "https://github.com/BolongLin/claude-skills",
+  "repository": "https://github.com/BolongLin/claude-skills",
+  "license": "MIT",
+  "keywords": ["bento", "slides", "pptx", "powerpoint", "export", "presentation"]
+}

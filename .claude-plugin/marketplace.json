@@ -21,6 +21,14 @@
       "description": "Plan, deduplicate, archive, and verify papers across a personal Zotero library and Obsidian vault. Defaults to non-mutating plans and requires explicit approval before writes.",
       "category": "research",
       "keywords": ["zotero", "obsidian", "research", "papers", "arxiv", "literature-notes"]
+    },
+    {
+      "name": "bento-to-pptx",
+      "version": "1.0.0",
+      "source": "./plugins/bento-to-pptx",
+      "description": "Convert a bento/slides deck (*.bento.html) into a fully editable native PowerPoint (.pptx) — real text boxes, shapes, connectors, tables, native charts and speaker notes, plus PowerPoint Morph pairing for bento morph slides.",
+      "category": "productivity",
+      "keywords": ["bento", "slides", "pptx", "powerpoint", "export", "presentation"]
     }
   ]
 }
