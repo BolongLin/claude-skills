@@ -1,0 +1,21 @@
+// Effective behavior reproduced from the source server's Zellij 0.44.x setup.
+// Keep defaults for keybindings so this stays compact and version-compatible.
+default_shell "__ZELLIJ_DEFAULT_SHELL__"
+default_layout "compact"
+show_startup_tips false
+show_release_notes false
+pane_frames false
+mouse_mode true
+on_force_close "detach"
+
+// Persist layouts and discovered commands, but never serialize terminal output.
+session_serialization true
+serialize_pane_viewport false
+
+// Remote browser sharing must be an explicit, separately secured decision.
+web_server false
+web_sharing "off"
+
+load_plugins {
+    zellij:link
+}

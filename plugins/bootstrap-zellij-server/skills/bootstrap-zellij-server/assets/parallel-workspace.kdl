@@ -1,0 +1,13 @@
+layout {
+    cwd "__ZELLIJ_WORKDIR__"
+    tab name="work" focus=true split_direction="vertical" {
+        pane name="main" size="60%" focus=true
+        pane split_direction="horizontal" {
+            pane name="worker-1"
+            pane name="worker-2"
+        }
+    }
+    tab name="monitor" {
+        pane name="monitor"
+    }
+}
