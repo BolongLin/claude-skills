@@ -29,6 +29,14 @@
       "description": "Convert a bento/slides deck (*.bento.html) into a fully editable native PowerPoint (.pptx) — real text boxes, shapes, connectors, tables, native charts and speaker notes, plus PowerPoint Morph pairing for bento morph slides.",
       "category": "productivity",
       "keywords": ["bento", "slides", "pptx", "powerpoint", "export", "presentation"]
+    },
+    {
+      "name": "bootstrap-zellij-server",
+      "version": "1.0.0",
+      "source": "./plugins/bootstrap-zellij-server",
+      "description": "Install a checksum-verified Zellij release and initialize a persistent multi-pane Linux workspace with a systemd user service or native detached-session fallback.",
+      "category": "devops",
+      "keywords": ["zellij", "terminal", "multiplexer", "linux", "systemd", "workspace", "bootstrap"]
     }
   ]
 }

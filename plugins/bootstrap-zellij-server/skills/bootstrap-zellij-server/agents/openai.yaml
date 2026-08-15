@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bootstrap Zellij Server"
+  short_description: "Initialize persistent parallel Zellij workspaces"
+  default_prompt: "Use $bootstrap-zellij-server to initialize a persistent parallel Zellij workspace on this Linux server."

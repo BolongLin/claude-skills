@@ -1,0 +1,14 @@
+{
+  "name": "bootstrap-zellij-server",
+  "version": "1.0.0",
+  "displayName": "Bootstrap Zellij Server",
+  "description": "Install a verified Zellij release and initialize a persistent multi-pane Linux workspace with an optional systemd user service.",
+  "author": {
+    "name": "BolongLin",
+    "url": "https://github.com/BolongLin"
+  },
+  "homepage": "https://github.com/BolongLin/claude-skills",
+  "repository": "https://github.com/BolongLin/claude-skills",
+  "license": "MIT",
+  "keywords": ["zellij", "terminal", "multiplexer", "linux", "systemd", "workspace", "bootstrap"]
+}
